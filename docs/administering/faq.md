@@ -276,11 +276,11 @@ screen and click **Personalization**. You can enter a URL as the **Splash URL (e
 For security reasons, the page must be hosted within your Sandstorm server's wildcard host
 (otherwise it will be blocked by `Content-Security-Policy`). We suggest using a static web
 publishing app like [Hacker
-CMS](https://apps.sandstorm.io/app/nqmcqs9spcdpmqyuxemf0tsgwn8awfvswc58wgk375g4u25xv6yh) to host the
+CMS](https://apps.sandstorm.org/app/nqmcqs9spcdpmqyuxemf0tsgwn8awfvswc58wgk375g4u25xv6yh) to host the
 content.
 
 This feature is experimental; in particular the style and positioning of the login box is subject to
-change without notice. Please [let us know](https://github.com/sandstorm-io/sandstorm/issues) if
+change without notice. Please [let us know](https://github.com/sandstorm-org/sandstorm/issues) if
 you'd like to see it stabilize.
 
 When creating your own page like this, we suggest using the Oasis splash URL as a starting point.
@@ -292,7 +292,7 @@ CSS rules to guide your own.
 Yes. Set the `http_proxy` and `https_proxy` environment variables in your systemd service or init
 script. Right now, this can be used to install apps, but other uses of the proxy are untested. If
 you discover problems with the HTTP proxy support, please [file a
-bug](https://github.com/sandstorm-io/sandstorm/issues).
+bug](https://github.com/sandstorm-org/sandstorm/issues).
 
 As background, a Sandstorm server uses Internet access to achieve tasks like:
 
@@ -424,7 +424,7 @@ to address the issue.
   the Sandstorm MongoDB instance, note that grain data is safely stored separately, so any grain data
   would not be affected.
 
-To get further help, please [open an issue on GitHub](https://github.com/sandstorm-io/sandstorm/issues/new). Please include the most recent 100 lines
+To get further help, please [open an issue on GitHub](https://github.com/sandstorm-org/sandstorm/issues/new). Please include the most recent 100 lines
 from the MongoDB log file, if you can.
 
 ## Installing and running without root privileges
@@ -502,7 +502,7 @@ and then refresh the page, in a loop. This is typically a symptom of Sandstorm r
 reverse proxy that needs WebSockets proxying to be enabled.
 
 For `nginx`: consult the
-[nginx-example.conf](https://github.com/sandstorm-io/sandstorm/blob/master/docs/administering/sample-config/nginx-example.conf)
+[nginx-example.conf](https://github.com/sandstorm-org/docs/blob/main/docs/administering/sample-config/nginx-example.conf)
 that we provide. Pay special attention to:
 
 - The `map $http_upgrade $connection_upgrade` section. You need to add this to the config
@@ -511,7 +511,7 @@ that we provide. Pay special attention to:
 - The two `proxy_set_header` lines relating to `Upgrade` and `Connection`.
 
 For `apache2`: consult the
-[apache-virtualhost.conf](https://github.com/sandstorm-io/sandstorm/blob/master/docs/administering/sample-config/apache-virtualhost.conf)
+[apache-virtualhost.conf](https://github.com/sandstorm-org/docs/blob/main/docs/administering/sample-config/apache-virtualhost.conf)
 that we provide. Pay special attention to the `RewriteRule` stanzas.
 
 ## Can I use Let's Encrypt for adding HTTPS to Sandstorm?
@@ -549,7 +549,7 @@ computer, we can suggest the following, though we haven't personally tried them.
 
 We are focusing on x86-64 because we only have so much time in the day. If you're a volunteer and
 interested in tackling the ARM/multi-architecture situation, then please speak up on the
-[related issue](https://github.com/sandstorm-io/sandstorm/issues/2083).
+[related issue](https://github.com/sandstorm-org/sandstorm/issues/2083).
 
 There are a few obstacles we'd need to overcome for Sandstorm to provide a good experience
 on ARM.

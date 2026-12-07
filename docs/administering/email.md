@@ -15,7 +15,7 @@ the grain's generated `publicId`@`hostname` address, or the verified
 email from the user's account (e.g. the e-mail address obtained via
 e.g. Google or Github or email login). The interfaces for sending/receiving e-mails
 are available in
-[hack-session.capnp](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/hack-session.capnp).
+[hack-session.capnp](https://github.com/sandstorm-org/sandstorm/blob/dev/src/sandstorm/hack-session.capnp).
 
 ## Outgoing SMTP
 
@@ -55,7 +55,7 @@ To allow Sandstorm grains to receive email, you need to do the following.
 
 One great way to test inbound email is to use the Roundcube app. To do that:
 
-- Install [Roundcube](https://apps.sandstorm.io/app/0qhha1v9ne1p42s5jw7r6qq6rt5tcx80zpg1f5ptsg7ryr4hws1h)
+- Install [Roundcube](https://apps.sandstorm.org/app/0qhha1v9ne1p42s5jw7r6qq6rt5tcx80zpg1f5ptsg7ryr4hws1h)
   from the Sandstorm app market into an account on your Sandstorm server.
 
 - Click **Create a mailbox** from Roundcube's app details page on your server.

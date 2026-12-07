@@ -18,7 +18,7 @@ There are three typical forms this can take.
 
 - **Selling accounts on a Sandstorm server.** The hosting provider installs Sandstorm and each
   customer receives an account on this Sandstorm server, giving the customer easy access to all the
-  productivity and collaboration apps in the [Sandstorm App Market](https://apps.sandstorm.io/).
+  productivity and collaboration apps in the [Sandstorm App Market](https://apps.sandstorm.org/).
   The hosting provider enforces resource quotas on each user through Sandstorm.
 
 - **Selling accounts on a Sandstorm server, plus auto-scaling.** Sandstorm by default runs on only

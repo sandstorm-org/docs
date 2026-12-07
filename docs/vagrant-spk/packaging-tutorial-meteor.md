@@ -192,17 +192,17 @@ App is now available from Sandstorm server. Ctrl+C to disconnect.
 
 When we visit the Sandstorm server, we'll see the app available. Open up
 this URL in your web browser:
-[http://local.sandstorm.io:6090/](http://local.sandstorm.io:6090/)
+[http://local.sandstorm.org:6090/](http://local.sandstorm.org:6090/)
 
-A note about `local.sandstorm.io`: This is the same as `localhost`,
+A note about `local.sandstorm.org`: This is the same as `localhost`,
 but in Sandstorm's security model, each session to the app uses a
 temporary subdomain of the main Sandstorm URL. This is an
 implementation detail that your app mostly does not need to know about,
 but it does mean that the domain name running Sandstorm needs
 [wildcard DNS](../administering/wildcard.md). We created
-`local.sandstorm.io` as an alias for `localhost` and gave it wildcard
+`local.sandstorm.org` as an alias for `localhost` and gave it wildcard
 DNS. You can rest assured that your interactions with
-`local.sandstorm.io` stay entirely on your computer.
+`local.sandstorm.org` stay entirely on your computer.
 
 Take a moment now to sign in. Choose **with a Dev account** and choose
 **Alice (admin)**. You will have to enter an email address; you can use
@@ -284,7 +284,7 @@ and change it to read:
 ```
 
 To refresh the information that shows up in
-[http://local.sandstorm.io:6090/](http://local.sandstorm.io:6090/),
+[http://local.sandstorm.org:6090/](http://local.sandstorm.org:6090/),
 find the terminal where you are running `vagrant-spk dev`. It should
 have this line at the end.
 
@@ -312,7 +312,7 @@ name -- **Analog Clock** -- and it allows you to make a **New clock**.
 The artifact that Sandstorm app authors deliver to users is a
 Sandstorm package (SPK) file, containing the app and all its
 dependencies. The typical way to distribute this is via the [Sandstorm
-app market](https://apps.sandstorm.io).
+app market](https://apps.sandstorm.org).
 
 We'll build an SPK now. To do that, we must first stop the dev
 server. To do that, open the terminal window containing the

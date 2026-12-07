@@ -1,15 +1,15 @@
-After you've completed developing and testing your app's package for Sandstorm, you can publish it in the [Sandstorm App Market](https://apps.sandstorm.io/).
+After you've completed developing and testing your app's package for Sandstorm, you can publish it in the [Sandstorm App Market](https://apps.sandstorm.org/).
 
 ## Get feedback on your app
 
 Before publishing an app to the Sandstorm app market, we recommend you
 email the [Sandstorm development email
-list](https://groups.google.com/forum/#!forum/sandstorm-dev) with a
+list](https://groups.io/g/sandstorm-dev-group) with a
 link to your package, to get feedback. Consider creating a
-[FileDrop](https://apps.sandstorm.io/app/nn7axgy3y8kvd0m1mtk3cwca34t916p5d7m4j1j2e874nuz3t8y0)
+[FileDrop](https://apps.sandstorm.org/app/nn7axgy3y8kvd0m1mtk3cwca34t916p5d7m4j1j2e874nuz3t8y0)
 grain containing your SPK file.
 
-The [app testing guide](https://github.com/sandstorm-io/sandstorm/wiki/Testing) provides
+The [app testing guide](https://github.com/sandstorm-org/sandstorm/wiki/Testing) provides
 some guidelines for what to look for while testing.
 
 ## Double-check your app ID
@@ -67,7 +67,7 @@ stored keys in `~/.sandstorm-keyring` instead of
 ## Verify your identity
 
 The next step is to prove that _you_ own the app ID, so that the
-[Sandstorm app market](https://apps.sandstorm.io/) can confidently
+[Sandstorm app market](https://apps.sandstorm.org/) can confidently
 list your contact details on your app's listing page.
 
 The process is that you will:
@@ -115,7 +115,7 @@ To verify your signature, you also need to export your public key and include it
 
 ## Add required metadata
 
-Your app's manifest, or package definition file, (`sandstorm-pkgdef.capnp`) contains all of the metadata to list it in the app store, including descriptions, screenshots, categories, and more. You can look at [Etherpad's manifest](https://github.com/kentonv/etherpad-lite/blob/sandstorm/sandstorm-pkgdef.capnp) for an example of how the data is formatted, and the most current version of the file which defines acceptable fields and values for package definition files can be found [here](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/package.capnp). You can see Etherpad's app store listing [here](https://apps.sandstorm.io/app/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60).
+Your app's manifest, or package definition file, (`sandstorm-pkgdef.capnp`) contains all of the metadata to list it in the app store, including descriptions, screenshots, categories, and more. You can look at [Etherpad's manifest](https://github.com/sandstorm-org/etherpad-lite-sandstorm/blob/main/.sandstorm/sandstorm-pkgdef.capnp) for an example of how the data is formatted, and the most current version of the file which defines acceptable fields and values for package definition files can be found [here](https://github.com/sandstorm-org/sandstorm/blob/dev/src/sandstorm/package.capnp). You can see Etherpad's app store listing [here](https://apps.sandstorm.org/app/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60).
 
 ### Metadata guide
 
@@ -207,6 +207,6 @@ You can run `spk verify mypackage.spk` on your app package to see the details of
 
 In order to submit your app to the market, you need to run one of the following commands, depending on your build tool: `spk publish mypackage.spk` or `vagrant-spk publish mypackage.spk`.
 
-It will then go into the queue for us to review. Apps which are submitted but not yet approved can be found on the [experimental app market](https://apps.sandstorm.io/?experimental=true).
+It will then go into the queue for us to review. Apps which are submitted but not yet approved can be found on the [experimental app market](https://apps.sandstorm.org/?experimental=true).
 
 We'll check that everything looks right. If it does, we'll publish the app, otherwise we'll email you to let you know what needs fixing.

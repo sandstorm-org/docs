@@ -48,7 +48,7 @@ Then, run:
 
 ## Installing Apps
 
-To install an app, you must manually obtain the app's SPK package file, then upload it to your server through Sandstorm's web interface. To obtain an SPK package from the app market, [visit the market](https://apps.sandstorm.io), find the app you want, and click the "Download SPK" button in the upper-right of the app's page. This will download the SPK file.
+To install an app, you must manually obtain the app's SPK package file, then upload it to your server through Sandstorm's web interface. To obtain an SPK package from the app market, [visit the market](https://apps.sandstorm.org), find the app you want, and click the "Download SPK" button in the upper-right of the app's page. This will download the SPK file.
 
 Unfortunately, the file will download with a name that is a long string of letters and numbers and does not end with `.spk`. You will need to rename the file to end with `.spk` before you can upload it to Sandstorm.
 
@@ -68,9 +68,10 @@ If you wish to mark certain applications as pre-installed for all users, or want
 
 In the admin settings, under "App sources", you can configure a custom URL to use for the "App Market" and the "App Index".
 
-The **App Market** is a user interface (web page) where users can browse available apps and choose apps to install. Normally, this is at [apps.sandstorm.io](https://apps.sandstorm.io). This is where users are sent when they click the "Install..." button on the Apps list in Sandstorm.
+The **App Market** is a user interface (web page) where users can browse available apps and choose apps to install. Normally, this is at [apps.sandstorm.io](https://apps.sandstorm.org). This is where users are sent when they click the "Install..." button on the Apps list in Sandstorm.
 
-The **App Index** is a server which provides app package downloads and an API to read app metadata. The App Market user interface obtains its data from the App Index. Additionally, Sandstorm servers directly query the App Index in order to discover and automatically download app updates. Normally, the app index is located at `app-index.sandstorm.io`.
+The **App Index** is a server which provides app package downloads and an API to read app metadata. The App Market user interface obtains its data from the App Index. Additionally, Sandstorm servers directly query the App Index 
+in order to discover and automatically download app updates. The default app index is also at [apps.sandstorm.io](https://apps.sandstorm.org), but these do not need to be at the same location.
 
 ### The App Index
 
@@ -78,17 +79,17 @@ The "App Index" is a web endpoint that serves app package downloads and metadata
 
 Instead, you can set up an app index by running a static web server and hosting a set of files. The required files are:
 
-* `/apps/index.json`: Metadata blob describing all apps. For example, here is [the official index.json](https://app-index.sandstorm.io/apps/index.json).
+* `/apps/index.json`: Metadata blob describing all apps. For example, here is [the official index.json](https://apps.sandstorm.org/apps/index.json).
 
-    The structure of this JSON is defined in the source code by [schema type `AppIndexForMarket` in app-index.capnp](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/app-index/app-index.capnp#L55).
+    The structure of this JSON is defined in the source code by [schema type `AppIndexForMarket` in app-index.capnp](https://github.com/sandstorm-org/sandstorm-marketplace/blob/main/crates/marketplace-grain/schema/sandstorm/app-index/app-index.capnp#L55).
 
     For the purpose of auto-updates, only `appId`, `packageId`, and `versionNumber` really need to be filled in. The other metadata is normally consumed by the App Market front-end.
 
-* `/apps/<app-id>.json`: Extended metadata about each app. These files aren't queried for auto-update purposes, only by the app market front-end. For example, see [Wekan's app metadata](https://app-index.sandstorm.io/apps/m86q05rdvj14yvn78ghaxynqz7u2svw6rnttptxx49g1785cdv1h.json).
+* `/apps/<app-id>.json`: Extended metadata about each app. These files aren't queried for auto-update purposes, only by the app market front-end. For example, see [Wekan's app metadata](https://apps.sandstorm.org/apps/m86q05rdvj14yvn78ghaxynqz7u2svw6rnttptxx49g1785cdv1h.json).
 
-* `/packages/<package-id>`: SPK package files. `<package-id>` is the first half of the sha256 of the package, i.e. what you get from `sha256sum package.spk | head -c 32`. Note that the filenames don't have the `.spk` extension here. For example, here is [version 0.16.0~2017-03-21 of Wekan](https://app-index.sandstorm.io/packages/5a4a7ae7adbcc0876bdab2b0216d6152).
+* `/packages/<package-id>`: SPK package files. `<package-id>` is the first half of the sha256 of the package, i.e. what you get from `sha256sum package.spk | head -c 32`. Note that the filenames don't have the `.spk` extension here. For example, here is [version 0.16.0~2017-03-21 of Wekan](https://apps.sandstorm.org/packages/5a4a7ae7adbcc0876bdab2b0216d6152).
 
-* `/images/<image-id>`: Images, e.g. icons, for consumption by the app market front-end. Not used for auto-updates. For example, here is [Wekan's icon](https://app-index.sandstorm.io/images/9512e76b225d6aad70dadc2227e2b06f.svg).
+* `/images/<image-id>`: Images, e.g. icons, for consumption by the app market front-end. Not used for auto-updates. For example, here is [Wekan's icon](https://apps.sandstorm.org/images/d3d1298952c6a75ed05f67d739705b95.svg).
 
 If you want to clone the entire Sandstorm app index, you could set up a cron job which copies all of the files periodically. You will need to discover what files to copy by starting from `index.json` and lookit at all the `appId` and `packageId` fields, mapping them to the respective `/apps/<app-id>.json` and `/packages/<package-id>` URLs, and downloading those. (If you plan to run an app market, you will need to crawl images as well.)
 
@@ -96,13 +97,13 @@ If you want to clone the entire Sandstorm app index, you could set up a cron job
 
 The "app market" is the web UI that users see when they click "install app".
 
-If you have a full App Index set up (see above), you can run your own copy of Sandstorm's official App Market, the code for which can be found here: https://github.com/sandstorm-io/sandstorm-app-market
+You can run your own copy of Sandstorm's official App Market, which is published on itself here: https://apps.sandstorm.org/app/3theazdrcs30r9qysmh6ks0vndm3z4xkuk6k9qmu506h7mamvqg0/
 
 Alternatively, you could set up a simple static web page. The "install" button for each app should link the user to:
 
     https://<sandstorm-host>/install/<package-id>?url=https://<app-index-host>/packages/<package-id>
 
-For an example of a simple web page implementing an app market, see [Sandstorm's very old app list](https://sandstorm.io/apps/index) (WARNING: this page is extremely outdated, but it still works as an example).
+For an example of a simple web page implementing an app market, see [Sandstorm's very old app list](https://sandstorm.org/apps/) (WARNING: this page is extremely outdated, but it still works as an example).
 
 ## Please Contribute Scripts
 

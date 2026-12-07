@@ -107,9 +107,9 @@ This will build `my-app.spk` for distribution. You can upload this to any Sandst
 
 ### Publish your app
 
-If you packaged a cool app to Sandstorm, [we want to know about it](https://groups.google.com/group/sandstorm-dev)!
+If you packaged a cool app to Sandstorm, [we want to know about it](https://groups.io/g/sandstorm-dev-group)!
 
-You should check out the [app publishing guide](publishing-apps.md) for details on how to submit your app to the [App Market](https://apps.sandstorm.io).
+You should check out the [app publishing guide](publishing-apps.md) for details on how to submit your app to the [App Market](https://apps.sandstorm.org).
 
 ## Tips and Tricks
 
