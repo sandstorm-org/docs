@@ -5,9 +5,9 @@ apps on top of Sandstorm, package existing apps, and understand how apps and San
 <a class="next-step tutorial" href="../vagrant-spk/packaging-tutorial/">New? Try tutorial</a>
 <a class="next-step why" href="https://sandstorm.org/developer">Why Sandstorm</a>
 <a class="next-step discussion" href="https://groups.io/g/sandstorm-dev-group/topics">Community Q&amp;A</a>
-<a class="next-step app-market" href="https://apps.sandstorm.io/">See App Market</a>
+<a class="next-step app-market" href="https://apps.sandstorm.org/">See App Market</a>
 <a class="next-step live-chat" href="https://sandstorm.zulipchat.com">Live chat</a>
-<a class="next-step demo-app" href="https://apps.sandstorm.io/app/0dp7n6ehj8r5ttfc0fj0au6gxkuy1nhw2kx70wussfa1mqj8tf80">Try a demo app</a>
+<a class="next-step demo-app" href="https://apps.sandstorm.org/app/0dp7n6ehj8r5ttfc0fj0au6gxkuy1nhw2kx70wussfa1mqj8tf80">Try a demo app</a>
 </div>
 <!-- <div class="next-step">Sample apps in PHP, Python, Meteor</div> -->
 

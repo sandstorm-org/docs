@@ -47,7 +47,7 @@ requests; a single slash (`"/"`) indicates that your entire app should be availa
 Sandstorm API subdomain.
 
 For apps not using `sandstorm-http-bridge`, read [the relevant Cap'n Proto
-files](https://github.com/sandstorm-io/sandstorm/search?l=cap%27n-proto&type=Code&utf8=%E2%9C%93&q=ApiSession).
+files](https://github.com/sandstorm-org/sandstorm/search?l=cap%27n-proto&type=Code&utf8=%E2%9C%93&q=ApiSession).
 
 ## How to generate an API token
 
@@ -77,7 +77,7 @@ text controlled by the app, which also has an API token inside. Because it is im
 IFRAME, the app cannot read the token out of the offer template, which is good for app isolation.
 
 You can see an example by launching [a GitWeb
-demo](https://oasis.sandstorm.io/appdemo/6va4cjamc21j0znf5h5rrgnv0rpyvh1vaxurkrgknefvj0x63ash).
+demo](https://demo.sandstorm.io/appdemo/6va4cjamc21j0znf5h5rrgnv0rpyvh1vaxurkrgknefvj0x63ash).
 
 To create an offer template:
 
@@ -137,7 +137,7 @@ You can use the DT5hkM18CejvQomjIM1AVT4zqQdOdoFCid898bP2hQS key to reach me at h
 
 **Note**: API tokens created this way must be used within 5 minutes,
 or else they [automatically
-expire](https://github.com/sandstorm-io/sandstorm/search?utf8=%E2%9C%93&q=selfDestructDuration). To
+expire](https://github.com/sandstorm-org/sandstorm/search?utf8=%E2%9C%93&q=selfDestructDuration). To
 prevent this from becoming a serious problem, the Sandstorm shell
 automatically refreshes the IFRAME every 5 minutes.
 
@@ -155,7 +155,7 @@ automatically refreshes the IFRAME every 5 minutes.
   have, when the user lists the API tokens and sharing links they have
   generated.
 
-* `roleAssignment`: **[roleAssignmentPattern](https://github.com/sandstorm-io/sandstorm/blob/ae62d09e374ac4cea406d5347c3d15d53ae61a84/shell/imports/sandstorm-db/db.js#L1289) (optional)** of
+* `roleAssignment`: **[roleAssignmentPattern](https://github.com/sandstorm-org/sandstorm/blob/ae62d09e374ac4cea406d5347c3d15d53ae61a84/shell/imports/sandstorm-db/db.js#L1289) (optional)** of
   permissions to apply to inbound requests. Use this to create API
   tokens with limited permissions, such as a read-only view. We recommend
   `roleId` which can be set to an integer representing a role defined in the
@@ -243,7 +243,7 @@ the browser that the other can read.
 There is also a generic API hostname that allows all API tokens. However, if you make a request to
 the generic API hostname using HTTP Basic auth, then those requests are subject to a [whitelist of
 non-web-browser `User-Agent`
-strings](https://github.com/sandstorm-io/sandstorm/search?utf8=%E2%9C%93&q=isAllowedBasicAuthUserAgent). Therefore,
+strings](https://github.com/sandstorm-org/sandstorm/search?utf8=%E2%9C%93&q=isAllowedBasicAuthUserAgent). Therefore,
 it is vastly easier to configure HTTP clients to use the token-specific hostname.
 
 ## Header modification by Sandstorm
@@ -265,7 +265,7 @@ headers.
 - Sandstorm applies a HTTP request and response header whitelist because some HTTP headers modify
   the meaning of the request, and we do not have a full list of safe headers. If your app needs HTTP
   headers that Sandstorm does not support, please file an issue similar to [this
-  one](https://github.com/sandstorm-io/sandstorm/issues/1897) and accept our apologies.
+  one](https://github.com/sandstorm-org/sandstorm/issues/1897) and accept our apologies.
 
 If you run into trouble with Sandstorm's header modification, please email the [sandstorm-dev Google
 Group](groups.google.com/d/forum/sandstorm-dev).
@@ -286,4 +286,4 @@ header containing the API user's IP address, assuming it is using `sandstorm-htt
 If you want to capture IP address by default for your app, you can distribute sample Javascript code
 with the app that sets the `X-Sandstorm-Passthrough` header on `XMLHttpRequest` calls. One app that
 does this is
-[Piwik](https://apps.sandstorm.io/app/xuajusd5d4a9v4js71ru0cwj9wn984q1x8kny10htsp8f5dcfep0).
+[Piwik](https://apps.sandstorm.org/app/xuajusd5d4a9v4js71ru0cwj9wn984q1x8kny10htsp8f5dcfep0).

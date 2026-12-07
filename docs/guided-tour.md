@@ -36,7 +36,7 @@ In the above tutorial, we allow the virtual machine to be reached on **port 80**
 
 ### SSH in, and run the Sandstorm install script
 
-Follow the instructions at [https://sandstorm.io/install/](https://sandstorm.io/install/).
+Follow the instructions at [https://sandstorm.org/install/](https://sandstorm.org/install/).
 
 I personally recommend using the Google login provider, but naturally you can choose any you like.
 
@@ -65,13 +65,13 @@ Etherpad is a real-time text editor that demonstrates how to use Sandstorm that 
 
 You're now in an Etherpad document. Installing Etherpad allows you to create as many Etherpad documents as you want.
 
-If you want to create spreadsheets on your server, consider installing [Ethercalc](https://apps.sandstorm.io/app/a0n6hwm32zjsrzes8gnjg734dh6jwt7x83xdgytspe761pe2asw0).
+If you want to create spreadsheets on your server, consider installing [Ethercalc](https://apps.sandstorm.org/app/a0n6hwm32zjsrzes8gnjg734dh6jwt7x83xdgytspe761pe2asw0).
 
-If you want to edit scientific documents, consider installing [ShareLaTeX](https://apps.sandstorm.io/app/5vuv7v0w7gu20z72m78n83rx9qqtqpmtk32f39823wh967z226qh).
+If you want to edit scientific documents, consider installing [ShareLaTeX](https://apps.sandstorm.org/app/5vuv7v0w7gu20z72m78n83rx9qqtqpmtk32f39823wh967z226qh).
 
-If you want to create presentations, consider installing [Hacker Slides](https://apps.sandstorm.io/app/7qvcjh7gk0rzdx1s3c8gufd288sesf6vvdt297756xcv4q8xxvhh).
+If you want to create presentations, consider installing [Hacker Slides](https://apps.sandstorm.org/app/7qvcjh7gk0rzdx1s3c8gufd288sesf6vvdt297756xcv4q8xxvhh).
 
-If you want to organize tasks with a kanban board, consider installing [Wekan](https://apps.sandstorm.io/app/m86q05rdvj14yvn78ghaxynqz7u2svw6rnttptxx49g1785cdv1h).
+If you want to organize tasks with a kanban board, consider installing [Wekan](https://apps.sandstorm.org/app/m86q05rdvj14yvn78ghaxynqz7u2svw6rnttptxx49g1785cdv1h).
 
 Each document is an _instance_ of that app, with Sandstorm isolating each one from each other.
 

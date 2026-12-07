@@ -24,7 +24,7 @@ By default, Sandstorm installs within **/opt/sandstorm**.
 **Note:** If you are having trouble finding `/opt/sandstorm`, it could be because you need to `vagrant
 ssh` into the virtual machine that runs Sandstorm for you.
 
-The [install script](https://github.com/sandstorm-io/sandstorm/tree/master/install.sh) creates a system
+The [install script](https://github.com/sandstorm-org/sandstorm/tree/dev/install.sh) creates a system
 service to run Sandstorm, by default.
 
 - To start Sandstorm, run: `sudo service sandstorm start` or `sudo systemctl start sandstorm`
@@ -91,11 +91,11 @@ To manually inspect these processes, consider using `strace` and `ps` on a runni
 ### Sandstorm itself
 
 We release new versions of Sandstorm approximately once per week. We release them to
-[dl.sandstorm.io](https://dl.sandstorm.io/) as `tar.xz` files.  Since they contain not just
+[dl.sandstorm.org](https://dl.sandstorm.org/) as `tar.xz` files.  Since they contain not just
 Sandstorm but all of Sandstorm's dependencies, we call them the **Sandstorm bundle.**
 
 Since September 2015, we [sign updates and Sandstorm verifies these
-signatures](https://blog.sandstorm.io/news/2015-09-24-is-curl-bash-insecure-pgp-verified-install.html).
+signatures](https://sandstorm.org/news/2015-09-24-is-curl-bash-insecure-pgp-verified-install).
 By default, Sandstorm checks for updates every day. You can configure this behavior by editing `sandstorm.conf`.
 
 This setting enables automatic updates.
@@ -120,11 +120,11 @@ we intend for our automatic updates to not cause any downtime.
 Sandstorm apps are distributed as **SPK** files. They contain contain a Linux web app and all its
 dependencies, as well as metadata like the app version and author name. The SPK file format is
 defined using Cap'n Proto as
-[package.capnp](https://github.com/sandstorm-io/sandstorm/blob/master/src/sandstorm/package.capnp)
+[package.capnp](https://github.com/sandstorm-org/sandstorm/blob/dev/src/sandstorm/package.capnp)
 and you can use the `spk` command line tool to analyze a package.
 
-Sandstorm.io, the organization, maintains a list of packages in an [app
-market](https://apps.sandstorm.io/). The app market publishes metadata about what apps are
+The Sandstorm team maintains a list of packages in an [app
+market](https://apps.sandstorm.org/). The app market publishes metadata about what apps are
 available, called the **app index.** Every day, Sandstorm downloads this file. For every app in the
 app index, if a user on your Sandstorm server has an older version installed, Sandstorm creates a
 notification suggesting that the user click a button to update to the latest version.
