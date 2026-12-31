@@ -23,7 +23,7 @@ When Tempest is available, it will return a value of `tempest`.
 ## Implementing a fork with app platform features
 
 The Sandstorm project welcomes forks. If a forked codebase adds additional
-app platform API features, we recommend they [modify this value](https://github.com/sandstorm-io/sandstorm/pull/3766)
+app platform API features, we recommend they [modify this value](https://github.com/sandstorm-org/sandstorm/pull/3766)
 which can only be changed in the source code. By encouraging apps to check
 the value of `SERVER_RUNTIME` prior to invoking custom API features, apps
 can be built which support multiple implementations of the platform, and

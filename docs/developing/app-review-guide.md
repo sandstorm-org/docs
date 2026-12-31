@@ -4,10 +4,11 @@ and the community about the process, and serve as a guide to app reviewers.
 
 ## New app approval process
 
-When an app is submitted to the app market, it becomes immediately available
-on the [experimental market](https://apps.sandstorm.org/?experimental=true) for
-testing and evaluation. App reviewers are notified that a new package is in
-the queue.
+When an app is submitted to the app market, app reviewers are notified that
+a new package is in the queue. If the author has previously published an app
+in the market, the new app becomes immediately available on the
+[experimental market](https://apps.sandstorm.org/?experimental=true) for
+testing and evaluation. 
 
 During app review, an app reviewer will email the developer at the contact
 email listed in the package metadata, introducing themselves and covering the
@@ -62,22 +63,33 @@ of the Sandstorm sandbox. For example, we may block approval on an app which att
 to load an analytics script from an outside server, or does not make it suitably
 clear to a user why it needs certain outside network access prior to requesting it.
 
-**Note:** Client-side loading is a known gap in Sandstorm's security model that we
-intend to close. Not only is misuse of it a security or privacy issue, its use may
-lead to apps that break when Sandstorm closes this gap.
+**Note:** Client-side loading is a known gap in Sandstorm's security model that we intend to
+close. Not only is misuse of it a security or privacy issue, its use may lead to apps
+that break when Sandstorm closes this gap. vagrant-spk disables client-side loading by
+default to ensure apps work without it during development, but you may not notice
+scripts with client-side loading until running on a production server.
+
+## Features not available to all users
+
+At present, all apps on the App Market are usable by Sandstorm users without admin
+access. We presently are not approving apps for the published market which require
+the IpNetwork capability.
+
+Sandstorm apps submitted to the App Market are tested against the current version
+of Sandstorm. However, if your app wishes to support legacy Sandstorm.io releases or
+features only available in forks, it should implement [feature detection](../developing/feature-detection.md)
+to maintain compatibility.
 
 ## Commercial or proprietary apps
 
 The Sandstorm App Market permits both commercial and proprietary apps, however
-official support for app purchase and licensing is not currently available. For an
-app that is merely closed source, but free, this may not pose an issue. For apps
-which require some form of licensing to function, we expect at minimum that the
-app description clearly and prominently specifies the licensing requirements and
-activation method. We would also encourage the app to have at least a minimal level of
-functionality such as a trial or limited version, such that users can experience the
-app before deciding on a purchase. As this is a territory the Sandstorm app review
-team hasn't spent a lot of time on, interested parties may wish to reach out to the
-Sandstorm community for feedback prior to committing significant work here.
+they are not our primary focus. Developers of these apps should be aware that the
+Market lacks support for payment or copy protection. Sandstorm as a project leans in
+favor of user autonomy and privacy. We do not consider DRM or license enforcement to
+be a valid reason for requesting broader permissions than would otherwise be required;
+see the section above regarding approval blocking issues. If you feel you need to
+implement some kind of DRM for your app, talk to us first, before investing time and
+effort into a solution that we may not find acceptable to publish in the Market.
 
 ## Copyright and copyleft
 
@@ -85,12 +97,6 @@ The developer is responsible for ensuring their packages comply with all relevan
 copyright or copyleft limitations. If a package is reported to us as in violation of a
 license, it may be pulled from the App Market.
 
-Sandstorm package files (or SPKs) are an archive format which includes a variety of
-components needed to run a given application. Often the process of building an SPK pulls
-in components and libraries from open source distributions such as Debian. We believe
-these fall comfortably within the GPLv3's [system libraries exception](https://www.gnu.org/licenses/quick-guide-gplv3.html#less-source-to-distribute-new-system-libraries-exception) and falls well within the spirit of most open source licensing models.
-
-Open source Sandstorm packages generally provide all of the information necessary to modify
-and recreate them, including where to get any other components required to build the SPK,
-however, proprietary apps may need to seek legal counsel on what requirements are needed
-to comply.
+Sandstorm app packages normally include all of an app's userspace dependencies, which
+typically includes many third-party libraries. App developers are responsible for
+complying with the licenses of all libraries that are included in their app package.
