@@ -45,7 +45,9 @@ nav:
         - "Connecting grains to each other & Sandstorm via the powerbox": "developing/powerbox.md"
         - "Email from apps": "developing/email-from-apps.md"
         - "Feature detection": "developing/feature-detection.md"
-    - "App market publishing guide": "developing/publishing-apps.md"
+    - Publishing to the App Market:
+        - "App market publishing guide": "developing/publishing-apps.md"
+        - "App review guide": "developing/app-review-guide.md"
 - Administering:
     - "Overview": "administering.md"
     - "Administrator's guide": "administering/guide.md"
