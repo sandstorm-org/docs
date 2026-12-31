@@ -197,9 +197,9 @@ Here you may embed a log of changes in GitHub-flavored Markdown. It is recommend
 ## Check your work
 
 Consider working through the [app testing
-guide](https://github.com/sandstorm-io/sandstorm/wiki/Testing) and/or
+guide](https://github.com/sandstorm-org/sandstorm/wiki/Testing) and/or
 emailing your app to the [sandstorm-dev email
-group](https://groups.google.com/forum/#!forum/sandstorm-dev).
+group](https://groups.io/g/sandstorm-dev-group).
 
 You can run `spk verify mypackage.spk` on your app package to see the details of your metadata. Ensure everything looks like it is supposed to before you publish your app.
 
@@ -207,6 +207,4 @@ You can run `spk verify mypackage.spk` on your app package to see the details of
 
 In order to submit your app to the market, you need to run one of the following commands, depending on your build tool: `spk publish mypackage.spk` or `vagrant-spk publish mypackage.spk`.
 
-It will then go into the queue for us to review. Apps which are submitted but not yet approved can be found on the [experimental app market](https://apps.sandstorm.org/?experimental=true).
-
-We'll check that everything looks right. If it does, we'll publish the app, otherwise we'll email you to let you know what needs fixing.
+It will then go into the queue for us to review. Please see the [app review guide](../developing/app-review-guide.md) for details.
