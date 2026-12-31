@@ -150,6 +150,20 @@ Example:
 SANDCATS_BASE_DOMAIN=sandcats.io
 ```
 
+### HSTS_MAX_AGE
+
+This enables [HTTP Strict Transport Security (HSTS)](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) by providing a header indicating how many seconds the
+browser should remember that the server is only to be accessed over HTTPS. Note that this also prevents
+you from bypassing warnings when the certificate is expired or misconfigured. You may need to correct your
+HTTPS configuration using the CLI, or remove this configuration, restart Sandstorm, and clear your browser's
+HSTS cache.
+
+Example:
+
+```
+HSTS_MAX_AGE=31536000
+```
+
 ### ALLOW_DEMO_ACCOUNTS
 
 A boolean (true/false or yes/no) that controls if this Sandstorm server has [demo mode](demo.md) enabled.
